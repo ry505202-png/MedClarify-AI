@@ -4,7 +4,7 @@ from PIL import Image
 
 # --- CONFIGURATION ---
 # Replace with your actual API Key from Google AI Studio
-GENAI_API_KEY = "AIzaSyCzYmctwUIXuo8e__-fa1ja31pCMNWs8CY"
+GENAI_API_KEY = "Add your API key here"
 genai.configure(api_key=GENAI_API_KEY)
 
 # Initialize the model (Gemini 1.5 Flash is fastest for OCR)
